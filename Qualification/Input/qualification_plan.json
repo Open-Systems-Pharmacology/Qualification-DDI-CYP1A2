@@ -1,9 +1,9 @@
 {
-  "$schema": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/QualificationPlan/v3.3/schemas/OSP_Qualification_Plan_Schema.json",
+  "$schema": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/QualificationPlan/v3.7/schemas/OSP_Qualification_Plan_Schema.json",
   "Projects": [
     {
       "Id": "Tizanidine",
-      "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Tizanidine-Model/v2.0/Tizanidine-Model.json"
+      "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Tizanidine-Model/v2.1/Tizanidine-Model.json"
     },
     {
       "Id": "Ethinylestradiol",
